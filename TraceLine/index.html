@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TrackNet</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1> TrackNet</h1>
+  </header>
+
+  <main>
+    <div class="tracker">
+      <input type="text" id="trackingId" placeholder="Enter Tracking ID">
+      <button onclick="trackParcel()">Track</button>
+    </div>
+
+    <div id="result"></div>
+    <div id="map"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

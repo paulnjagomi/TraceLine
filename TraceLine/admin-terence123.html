@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Panel</h1>
+  </header>
+
+  <main>
+    <!-- Login Form -->
+    <div id="loginSection">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p id="loginMessage"></p>
+    </div>
+
+    <!-- Admin Controls -->
+    <div id="adminSection" style="display:none;">
+      <h2>Manage Parcels</h2>
+
+      <form id="parcelForm" onsubmit="saveParcel(event)">
+        <input type="text" id="parcelId" placeholder="Tracking ID" required>
+        <input type="text" id="origin" placeholder="Origin" required>
+        <input type="text" id="destination" placeholder="Destination" required>
+        <input type="text" id="status" placeholder="Status" required>
+        <input type="number" id="lat" step="any" placeholder="Latitude" required>
+        <input type="number" id="lng" step="any" placeholder="Longitude" required>
+        <button type="submit">Save Parcel</button>
+      </form>
+
+      <h3>Existing Parcels</h3>
+      <ul id="parcelList"></ul>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
